@@ -7,4 +7,5 @@ _**Use this wiki to navigate the exercises and understand what each project does
 - Find Maximum Number
 - Discount Calculation
 - Contact List
+- Counting
 - Security
